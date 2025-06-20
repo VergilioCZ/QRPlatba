@@ -1,3 +1,9 @@
+### About this fork
+This is a maintenance fork of dfridrich/qr-platba 1.0.1
+targeted at legacy PHP 5.5 systems.
+
+Upstream project: https://github.com/dfridrich/QRPlatba
+
 # QR Platba
 
 [![Latest Stable Version](https://poser.pugx.org/dfridrich/qr-platba/v/stable)](https://packagist.org/packages/dfridrich/qr-platba)
